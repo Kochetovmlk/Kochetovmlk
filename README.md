@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Application Security • Vulnerability Management • DevSecOps
+  <strong>Application Security • Vulnerability Management • DevSecOps</strong>
 </p>
 
 ---
