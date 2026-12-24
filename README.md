@@ -25,41 +25,45 @@
 - Email: mikhail.kochetov.04@list.ru
 
 
+## 🛡️ Security & Engineering Toolbox
 
-## 🛡️ AppSec & DevSecOps Toolbox
+**Application Security**
 
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?logo=burpsuite&logoColor=white)
-![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-000000?logo=owasp&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?logo=burpsuite&logoColor=white)
+![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?logo=owasp&logoColor=white)
 ![Semgrep](https://img.shields.io/badge/Semgrep-0B5FFF?logo=semgrep&logoColor=white)
 ![Trivy](https://img.shields.io/badge/Trivy-1904DA?logo=aqua&logoColor=white)
 
+**DevSecOps & Infrastructure**
+
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-000000?logo=ansible&logoColor=white)
-
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-333333?logo=ansible&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?logo=gitlab&logoColor=white)
-
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?logo=gitlab&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white)
 
+**Vulnerability Management**
+
 ![Nmap](https://img.shields.io/badge/Nmap-004B87)
 ![OpenVAS](https://img.shields.io/badge/OpenVAS-269539)
 ![Qualys](https://img.shields.io/badge/Qualys-ED2E26)
-![MaxPatrol VM](https://img.shields.io/badge/MaxPatrol%20VM-D71920)
+![MaxPatrol VM](https://img.shields.io/badge/MaxPatrol_VM-D71920)
 ![RedCheck](https://img.shields.io/badge/RedCheck-B91C1C)
+
+**Languages & Technologies**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 ---
-
 
 ---
 
