@@ -64,20 +64,7 @@
 
 ---
 
----
-
-## 📂 Projects
-
-- AppSec & DevSecOps Knowledge Base
-- HelpDesk Security Lab
-
-## 🏆 Achievements
-
-- CryptoFox 2026
-- NSUCRYPTO 2026
-- Мастер спорта России
-
-## 📜 Education & Certificates
+## 🎓 Education & Certificates
 
 ### Higher Education
 
@@ -87,5 +74,11 @@
 
 - <p>
   <a href="https://education.vk.company/curriculum/certificates/download/141409/c48c97d2-e79c-4fbc-896f-6930e800d73f/"><img src="https://img.shields.io/badge/VK_Education-0077FF?logo=vk&logoColor=white" align="absmiddle" alt="VK Education"></a>
-  <a href="https://education.vk.company/curriculum/certificates/download/141409/c48c97d2-e79c-4fbc-896f-6930e800d73f/"> Безопасность приложений</a>
+  <a href="https://education.vk.company/curriculum/certificates/download/141409/c48c97d2-e79c-4fbc-896f-6930e800d73f/">  Безопасность приложений</a>
 </p>
+
+## 🏆 Achievements
+
+- CryptoFox 2026
+- NSUCRYPTO 2026
+- Мастер спорта России
