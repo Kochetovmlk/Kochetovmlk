@@ -1,4 +1,4 @@
-<h1 align="center">Михаил Кочетов</h1>
+<h1 align="center">Рад видеть тебя на моей странице! 👋</h1>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Kochetovmlk/Kochetovmlk/main/mille.webp" width="250" alt="MILLE">
