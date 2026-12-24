@@ -15,11 +15,11 @@
 - Инженер по информационной безопасности.
 - Опыт работы в области Vulnerability Management.
 - Студент МГТУ им. Н. Э. Баумана, кафедра ИУ8.
-- Развиваюсь в направлении Application Security и Secure SDLC.
+<img src="./bmstu.png" width="24" alt="МГТУ"> МГТУ им. Н. Э. Баумана — кафедра ИУ8 «Информационная безопасность».
 
 ## 📫 Contacts
 
-- Telegram:[@Eternal_student_04](https://t.me/Eternal_student_04)
+- Telegram: [@Eternal_student_04](https://t.me/Eternal_student_04)
 - Email: mikhail.kochetov.04@list.ru
 
 
