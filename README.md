@@ -1,11 +1,11 @@
 <h1 align="center">Михаил Кочетов</h1>
 
 <p align="center">
-  <img src="./mille.webp" width="250" alt="MILLE — AppSec Mascot">
+  <img src="https://raw.githubusercontent.com/Kochetovmlk/Kochetovmlk/main/mille.webp" width="250" alt="MILLE">
 </p>
 
 <p align="center">
-  <b>Application Security • Vulnerability Management • DevSecOps</b>
+  Application Security • Vulnerability Management • DevSecOps
 </p>
 
 ---
