@@ -1,16 +1,56 @@
-## Hi there 👋
 
-<!--
-**Kochetovmlk/Kochetovmlk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Михаил Кочетов</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  Application Security • Vulnerability Management • DevSecOps
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔐 Обо мне
+
+- Инженер по информационной безопасности.
+- Опыт работы в области Vulnerability Management.
+- Студент МГТУ им. Н. Э. Баумана, кафедра ИУ8.
+- Развиваюсь в направлении Application Security и Secure SDLC.
+
+## 🛠️ Technical Skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+## 🛡️ Security Toolbox
+
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![OWASP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white)
+![Semgrep](https://img.shields.io/badge/Semgrep-00A8A8?style=for-the-badge&logo=semgrep&logoColor=white)
+![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=trivy&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-004B87?style=for-the-badge)
+![OpenVAS](https://img.shields.io/badge/OpenVAS-269539?style=for-the-badge)
+
+---
+
+## 📂 Projects
+
+- AppSec & DevSecOps Knowledge Base
+- HelpDesk Security Lab
+
+## 🏆 Achievements
+
+- CryptoFox 2026
+- NSUCRYPTO 2026
+- Мастер спорта России
+
+## 📜 Education & Certificates
+
+- МГТУ им. Н. Э. Баумана
+- Дополнительное профессиональное обучение
+
+## 📫 Contacts
+
+- Telegram:
+- Email:
+
