@@ -12,11 +12,11 @@
 
 ## 🔐 Обо мне
 
-- Information Security Engineer | AppSec • DevSecOps • Vulnerability Management
-- Web Application Security, Vulnerability Assessment, SAST/DAST/SCA
-- Security Automation, Vulnerability Triage, Secure SDLC
-- CI/CD Security, Container Security, Infrastructure as Code (IaC)
-- Monitoring, Observability & SRE Practices
+- 🛡️ Information Security Engineer | AppSec • DevSecOps • Vulnerability Management
+- 🔍 Web Application Security, Vulnerability Assessment, SAST/DAST/SCA
+- ⚙️ Security Automation, Vulnerability Triage, Secure SDLC
+- 🐳 CI/CD Security, Container Security, Infrastructure as Code (IaC)
+- 📊 Monitoring, Observability & SRE Practices
 - <img src="https://raw.githubusercontent.com/Kochetovmlk/Kochetovmlk/main/bmstu.png" width="24" align="absmiddle" alt="МГТУ"> МГТУ им. Н. Э. Баумана, кафедра ИУ8 «Информационная безопасность».
 
 ## 📫 Contacts
