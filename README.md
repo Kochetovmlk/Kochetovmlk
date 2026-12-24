@@ -17,6 +17,12 @@
 - Студент МГТУ им. Н. Э. Баумана, кафедра ИУ8.
 - Развиваюсь в направлении Application Security и Secure SDLC.
 
+## 📫 Contacts
+
+- Telegram:[@Eternal_student_04](https://t.me/Eternal_student_04)
+- Email:
+
+
 ## 🛠️ Technical Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -51,9 +57,3 @@
 
 - МГТУ им. Н. Э. Баумана
 - Дополнительное профессиональное обучение
-
-## 📫 Contacts
-
-- Telegram:
-- Email:
-
