@@ -66,15 +66,14 @@
 
 ## 🎓 Education & Certificates
 
-### Higher Education
-
 - <img src="https://raw.githubusercontent.com/Kochetovmlk/Kochetovmlk/main/bmstu.png" width="24" align="absmiddle" alt="МГТУ"> МГТУ им. Н. Э. Баумана — ИУ8 «Компьютерная безопасность»
-
-### Professional Education
-
 - <p>
   <a href="https://education.vk.company/curriculum/certificates/download/141409/c48c97d2-e79c-4fbc-896f-6930e800d73f/"><img src="https://img.shields.io/badge/VK_Education-0077FF?logo=vk&logoColor=white" align="absmiddle" alt="VK Education"></a>
   <a href="https://education.vk.company/curriculum/certificates/download/141409/c48c97d2-e79c-4fbc-896f-6930e800d73f/">  Безопасность приложений</a>
+</p>
+- <p>
+  <a href="ССЫЛКА_НА_СЕРТИФИКАТ"><img src="https://img.shields.io/badge/VK_Education-0077FF?logo=vk&logoColor=white" align="absmiddle" alt="VK Education"></a>
+  <a href="ССЫЛКА_НА_СЕРТИФИКАТ">DevOps/SRE-инженер</a>
 </p>
 
 ## 🏆 Achievements
