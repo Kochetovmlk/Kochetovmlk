@@ -14,7 +14,7 @@
 
 - Инженер по информационной безопасности.
 - Опыт работы в области Vulnerability Management.
-- <img src="https://raw.githubusercontent.com/Kochetovmlk/Kochetovmlk/main/bmstu.png" width="24" alt="МГТУ"> Студент МГТУ им. Н. Э. Баумана, кафедра ИУ8 «Информационная безопасность».
+- МГТУ им. Н. Э. Баумана, кафедра ИУ8 «Информационная безопасность».<img src="https://raw.githubusercontent.com/Kochetovmlk/Kochetovmlk/main/bmstu.png" width="24" alt="МГТУ">
 
 ## 📫 Contacts
 
