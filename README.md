@@ -85,15 +85,7 @@
 
 ### Professional Education
 
-<tr>
-  <td align="center" width="70">
-    <a href="https://education.vk.company/curriculum/certificates/download/141409/c48c97d2-e79c-4fbc-896f-6930e800d73f/">
-      <img src="https://cdn.simpleicons.org/vk/0077FF" width="40" alt="VK Education">
-    </a>
-  </td>
-  <td>
-    <b>VK Education</b><br>
-    <a href="https://education.vk.company/curriculum/certificates/download/141409/c48c97d2-e79c-4fbc-896f-6930e800d73f/">Безопасность приложений</a><br>
-    <sub>108 академических часов · 2026</sub>
-  </td>
-</tr>
+<tr<p>
+  <a href="https://education.vk.company/curriculum/certificates/download/141409/c48c97d2-e79c-4fbc-896f-6930e800d73f/"><img src="https://img.shields.io/badge/VK_Education-0077FF?logo=vk&logoColor=white" align="absmiddle" alt="VK Education"></a>
+  <a href="https://education.vk.company/curriculum/certificates/download/141409/c48c97d2-e79c-4fbc-896f-6930e800d73f/">Безопасность приложений</a>
+</p>
