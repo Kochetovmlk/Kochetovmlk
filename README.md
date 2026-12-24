@@ -85,4 +85,4 @@
 
 ### Professional Education
 
-- ![VK Education](https://img.shields.io/badge/VK_Education-0077FF?logo=vk&logoColor=white) [Безопасность приложений](https://education.vk.company/curriculum/certificates/download/141409/c48c97d2-e79c-4fbc-896f-6930e800d73f/)
+- [![VK Education](https://img.shields.io/badge/VK_Education-Безопасность_приложений-0077FF?logo=vk&logoColor=white)](https://education.vk.company/curriculum/certificates/download/141409/c48c97d2-e79c-4fbc-896f-6930e800d73f/)
