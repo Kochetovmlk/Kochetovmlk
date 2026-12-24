@@ -20,7 +20,7 @@
 ## 📫 Contacts
 
 - Telegram:[@Eternal_student_04](https://t.me/Eternal_student_04)
-- Email:
+- Email: mikhail.kochetov.04@list.ru
 
 
 ## 🛠️ Technical Skills
