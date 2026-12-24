@@ -1,6 +1,8 @@
 
 <h1 align="center">Михаил Кочетов</h1>
 
+<img align="right" src="walle.webp" width="200" alt="WALL-E">
+
 <p align="center">
   Application Security • Vulnerability Management • DevSecOps
 </p>
