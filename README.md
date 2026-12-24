@@ -79,6 +79,7 @@
 
 ## 🏆 Achievements
 
+- [Крипторегата 2026](https://raw.githubusercontent.com/Kochetovmlk/Kochetovmlk/main/awards/ПРИЗ%20НОЦ%20ИБ.png) — Всероссийская студенческая олимпиада по криптографии.
 - CryptoFox 2026
 - NSUCRYPTO 2026
 - Мастер спорта России
