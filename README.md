@@ -73,8 +73,10 @@
 </p>
 
 - <p>
-  <a href="ССЫЛКА_НА_СЕРТИФИКАТ"><img src="https://img.shields.io/badge/VK_Education-0077FF?logo=vk&logoColor=white" align="absmiddle" alt="VK Education"></a>
-  <a href="ССЫЛКА_НА_СЕРТИФИКАТ">DevOps/SRE-инженер</a>
+  <a href="https://education.vk.company/curriculum/certificates/download/141985/05d23940-7388-4564-bb2d-9f8a84d722d4/">
+    <img src="https://img.shields.io/badge/VK_Education-0077FF?logo=vk&logoColor=white" align="absmiddle" alt="VK Education">
+  </a>
+  <a href="https://education.vk.company/curriculum/certificates/download/141985/05d23940-7388-4564-bb2d-9f8a84d722d4/">DevOps/SRE-инженер</a>
 </p>
 
 ## 🏆 Awards & Achievements
